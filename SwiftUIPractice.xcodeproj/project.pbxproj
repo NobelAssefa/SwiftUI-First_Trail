@@ -11,7 +11,7 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		F41A8D862EBB4D1A0008E787 /* SwiftUIPractice */ = {
+		F41A8D942EBB8D990008E787 /* SwiftUIPractice */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = SwiftUIPractice;
 			sourceTree = "<group>";
@@ -32,7 +32,7 @@
 		F41A8D7B2EBB4D1A0008E787 = {
 			isa = PBXGroup;
 			children = (
-				F41A8D862EBB4D1A0008E787 /* SwiftUIPractice */,
+				F41A8D942EBB8D990008E787 /* SwiftUIPractice */,
 				F41A8D852EBB4D1A0008E787 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,7 +61,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				F41A8D862EBB4D1A0008E787 /* SwiftUIPractice */,
+				F41A8D942EBB8D990008E787 /* SwiftUIPractice */,
 			);
 			name = SwiftUIPractice;
 			packageProductDependencies = (
